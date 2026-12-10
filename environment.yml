@@ -1,4 +1,4 @@
-name: pm25-conformal
+name: a2-pm25-conformal
 channels:
   - conda-forge
 dependencies:
@@ -6,6 +6,12 @@ dependencies:
   - numpy
   - pandas
   - scikit-learn
+  - lightgbm
   - matplotlib
+  - requests
   - jupyter
   - pip
+  - pip:
+      - mapie
+      - torch
+      - cdsapi
