@@ -52,13 +52,15 @@ def grouped_bars(ax, d, kind, groups, ylabel):
 
 
 def fig_coverage(d):
-    fig, ax = plt.subplots(figsize=(6.5, 3.4))
+    fig, ax = plt.subplots(figsize=(7, 3.8))
     grouped_bars(ax, d, "coverage", GROUPS, "empirical coverage")
     ax.axhline(1 - ALPHA, color="k", ls="--", lw=1)
     ax.set_ylim(0.3, 1.0)
-    ax.text(2.45, 1 - ALPHA - 0.035, "target 0.90", ha="right", fontsize=8)
+    ax.set_xlim(-0.5, 3.15)
+    ax.text(2.5, 1 - ALPHA + 0.01, "target 0.90", va="bottom", fontsize=8)
     ax.set_title(f"Coverage by group, horizon {H} h (mean ± sd over 5 seeds)")
-    ax.legend(ncol=3, fontsize=7, frameon=False, loc="lower left")
+    ax.legend(ncol=6, fontsize=7, frameon=False, loc="upper center",
+              bbox_to_anchor=(0.5, -0.1), columnspacing=1.0, handlelength=1.2)
     fig.tight_layout(); fig.savefig(FIG / "fig1_coverage_by_group.png"); plt.close(fig)
 
 
