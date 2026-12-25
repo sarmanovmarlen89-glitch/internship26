@@ -1,0 +1,7 @@
+task,model,metric,value,seed
+A2,lightgbm_roll,MAE_h1,11.990782356366587,0
+A2,lightgbm_roll,RMSE_h1,23.975925380423043,0
+A2,lightgbm_roll,MAE_h6,17.406604115253884,0
+A2,lightgbm_roll,RMSE_h6,36.224919075267245,0
+A2,lightgbm_roll,MAE_h24,20.03161181137022,0
+A2,lightgbm_roll,RMSE_h24,38.827638453629255,0

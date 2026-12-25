@@ -1,0 +1,13 @@
+group,method,coverage,ci_low,ci_high,n_hours
+all,split,0.931,0.92,0.942,19352
+all,rolling_W30,0.884,0.874,0.894,18961
+all,aci_g0.005,0.899,0.889,0.908,19352
+all,aci_g0.02,0.899,0.891,0.907,19352
+winter,split,0.809,0.782,0.834,6752
+winter,rolling_W30,0.843,0.821,0.866,6752
+winter,aci_g0.005,0.904,0.886,0.921,6752
+winter,aci_g0.02,0.9,0.885,0.913,6752
+episode,split,0.559,0.459,0.657,806
+episode,rolling_W30,0.731,0.639,0.815,806
+episode,aci_g0.005,0.838,0.764,0.909,806
+episode,aci_g0.02,0.884,0.84,0.923,806

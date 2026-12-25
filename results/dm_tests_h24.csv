@@ -1,0 +1,10 @@
+group,A,B,mean_diff_winkler,days,z,p
+all,aci_g0.02,split,-32.0,930,-3.11,0.0019
+all,aci_g0.02,rolling_W30,-0.9,909,-0.12,0.9031
+all,aci_g0.02,aci_g0.005,2.8,930,0.76,0.4484
+winter,aci_g0.02,split,-40.8,318,-1.37,0.171
+winter,aci_g0.02,rolling_W30,-7.5,318,-0.38,0.7053
+winter,aci_g0.02,aci_g0.005,8.4,318,0.79,0.4287
+episode,aci_g0.02,split,-294.3,43,-2.31,0.0209
+episode,aci_g0.02,rolling_W30,-115.7,43,-1.2,0.2297
+episode,aci_g0.02,aci_g0.005,-51.5,43,-1.37,0.1718

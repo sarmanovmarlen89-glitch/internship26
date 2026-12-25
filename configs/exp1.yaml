@@ -1,0 +1,17 @@
+task: A2
+data:
+  source: OpenAQ US Embassy Bishkek (location 8827, sensor 25744)
+  file: bishkek_pm25_hourly.csv
+  freq: 1h
+  missing: keep_nan_exclude   # to confirm with mentor
+splits:                        # chronological, to confirm
+  train: ["2019-10-28", "2021-03-31"]
+  calibration: ["2021-04-01", "2022-03-31"]
+  test: ["2022-04-01", "2025-03-04"]
+horizons_h: [1, 6, 24]
+models: [persistence, seasonal_naive_24h, ar24_ridge, lightgbm, gru]
+conformal: [split, rolling, adaptive_aci]
+target_coverage: 0.90
+metrics: [MAE, RMSE, coverage, width, winkler]
+seeds: [0, 1, 2, 3, 4]
+winter_episode: {definition: "daily mean > 35 ug/m3", status: to confirm}
